@@ -7,6 +7,7 @@
 ## データ可視化
 * BI
   * Googleデータポータル
+  * Tableau
 
 # Orient:わかる
 ## データ分析
