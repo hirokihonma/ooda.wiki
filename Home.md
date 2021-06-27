@@ -5,6 +5,9 @@
 * データベース
 
 ## データ可視化
+* スプレッドシート
+  * Excel
+  * Googleスプレッドシート
 * BI
   * Googleデータポータル
   * Tableau
